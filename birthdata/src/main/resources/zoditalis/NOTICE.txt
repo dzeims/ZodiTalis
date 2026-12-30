@@ -1,0 +1,19 @@
+City data © GeoNames (https://www.geonames.org/), licensed under Creative
+Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+GeoNames provides the data as is, without warranties of accuracy or completeness.
+
+Snapshot of https://download.geonames.org/export/dump/ retrieved 2026-12-30.
+Files and SHA-256:
+cities15000.zip       4acc42e5dceb6354b4dcb726a6fff6bd36ffdcddf0397880f495346c6fd529a3
+countryInfo.txt       79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04
+admin1CodesASCII.txt  f8f097f17c62ce2d751a235be3cae5ca5d099c5794d8eab3afb0385f08f05813
+
+ZodiTalis transformed these extracts into a compressed TSV of 34,322 places:
+population-sorted records with normalized names, location and alias search
+keys, display names, region/country labels, coordinates and 356 IANA zone IDs.
+To refresh, place those three files in birthdata/build/geonames and run
+python import_cities.py from birthdata. Update the snapshot details here.
+
+The app uses the device's IANA time zone rules for the selected local date.
+Historical records, particularly before 1970, may be incomplete. The current
+city-to-zone mapping may not reflect historical boundary changes.
